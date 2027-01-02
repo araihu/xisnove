@@ -4,12 +4,12 @@ go 1.27.3
 
 require (
 	github.com/a-h/templ v0.3.1118
-	github.com/araihu/goshtoso v0.6.4
+	github.com/araihu/goshtoso v0.6.5
 	github.com/araihu/xisnove v0.0.0-20260726092612-07467ccf39e6
-	github.com/chromedp/cdproto v0.161.9
-	github.com/chromedp/chromedp v0.24.8
+	github.com/chromedp/cdproto v0.162.8
+	github.com/chromedp/chromedp v0.25.0
 	github.com/google/uuid v1.6.0
-	github.com/oapi-codegen/runtime v1.10.0
+	github.com/oapi-codegen/runtime v1.11.0
 )
 
 require (
@@ -26,9 +26,9 @@ require (
 	github.com/natefinch/atomic v1.0.1 // indirect
 	go.yaml.in/yaml/v3 v3.0.6 // indirect
 	golang.org/x/mod v0.43.0 // indirect
-	golang.org/x/net v0.62.0 // indirect
+	golang.org/x/net v0.65.0 // indirect
 	golang.org/x/sync v0.25.0 // indirect
-	golang.org/x/sys v0.50.0 // indirect
+	golang.org/x/sys v0.51.0 // indirect
 	golang.org/x/tools v0.52.0 // indirect
 )
 
